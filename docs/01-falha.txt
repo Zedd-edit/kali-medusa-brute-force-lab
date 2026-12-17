@@ -1,0 +1,13 @@
+HTTP/1.1 302 Found
+Date: Wed, 16 Dec 2026 21:20:52 GMT
+Server: Apache/2.2.8 (Ubuntu) DAV/2
+X-Powered-By: PHP/5.2.4-2ubuntu5.10
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate, post-check=0, pre-check=0
+Pragma: no-cache
+Set-Cookie: PHPSESSID=4e3f1796a699da61ac2e2cade68814e9; path=/
+Set-Cookie: security=high
+Location: login.php
+Content-Length: 0
+Content-Type: text/html
+
